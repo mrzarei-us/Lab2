@@ -27,6 +27,7 @@
 		19BF62CB2E92DFCA0046733D /* MemoryGame.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MemoryGame.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		19BF62DB2E92DFCD0046733D /* MemoryGameTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MemoryGameTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		19BF62E52E92DFCD0046733D /* MemoryGameUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MemoryGameUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		19E19FA42E9646B4006A3263 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -79,6 +80,7 @@
 				19BF62DE2E92DFCD0046733D /* MemoryGameTests */,
 				19BF62E82E92DFCD0046733D /* MemoryGameUITests */,
 				19BF62CC2E92DFCA0046733D /* Products */,
+				19E19FA42E9646B4006A3263 /* README.md */,
 			);
 			sourceTree = "<group>";
 		};

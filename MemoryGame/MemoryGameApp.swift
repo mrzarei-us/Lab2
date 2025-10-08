@@ -1,9 +1,7 @@
-//
-//  MemoryGameApp.swift
-//  MemoryGame
-//
-//  Created by Mohammadreza Zarei on 10/5/25.
-//
+// Lab#: Partner Lab 2
+// Group#: Lab 2 Partner 6
+// Partners: Kelvin Chao, Mohammad Reza Zarei
+// Date: 2025-10-07
 
 import SwiftUI
 
@@ -15,3 +13,12 @@ struct MemoryGameApp: App {
         }
     }
 }
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,25 @@
+# Xcode and Swift related
+DerivedData/
+build/
+*.xcuserdatad
+*.xcworkspace/xcuserdata/
+*.xcscmblueprint
+
+# macOS system files
+.DS_Store
+
+# User-specific settings
+xcuserdata/
+*.swp
+*.swo
+
+# Swift Package Manager
+Packages/
+.swiftpm/
+
+# Logs
+*.log
+
+# Other
+.idea/
+.vscode/
