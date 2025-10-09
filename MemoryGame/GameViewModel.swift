@@ -87,6 +87,8 @@ final class GameViewModel: ObservableObject {
             }
 
             // Delay turning cards back down so the player can see them briefly.
+                // This is causing some issues with rapid card selection
+                // ie select 3 cards and the 3rd card matches with the first card
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.7) { [weak self] in
                 guard let self = self else { return }
 
